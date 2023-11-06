@@ -71,4 +71,5 @@ November 4, 2023
 &emsp;i. <b>Webcam:</b> not required <br>
 
 <h3>Game Synopsis</h3>
+
 The goal of the game is to collect all the keys in the maze. After collecting all the keys, use the keys to open the door. The player must use the arrow keys on the keyboard to navigate the main character to the keys as in addition to the door without contacting any enemies.
