@@ -41,15 +41,19 @@ November 4, 2023
 	&emsp;Game Vision: <br>
 &emsp;Maze Runner is a classic maze puzzle game with a little extra added to it. It will feature an open maze where the player must travel through it to collect various keys to <br>&emsp;unlock a door that leads to an unexpected future. <br>
 &emsp;To enhance the player experience, the difficulty of the levels will increase as the game progresses. More specifically, level two will add enemies to the maze to make it <br>&emsp;harder for the player traverse through it. I wanted to create a game that presents the player with a fun, interactable environment, while also providing a mentally <br>&emsp;stimulating challenge. <br>
-	X-Statement: 
-	&emsp;Make your way through the maze in this all-new puzzle game! <br>
-	&emsp;There are keys to be found! Find them and unlock the door to see what the future holds!<br>
-Game Features
--	Fun graphics 
--	Basic Enemy AI
--	Keyboard controllable
--	Multi-level game
-Game Objectives 
+	
+&emsp;X-Statement: 
+	&emsp;<br>&emsp;Make your way through the maze in this all-new puzzle game! 
+	<br>&emsp;There are keys to be found! Find them and unlock the door to see what the future holds!<br>
+<h3>Game Features</h3>
+
+- Fun Graphics
+- Basic Enemy AI
+- Keyboard controllable
+- Multi-level game
+
+<h3> Game Objectives</h3>
+ 
 -	Collect the keys.
 -	Unlock the door.
 -	Avoid the enemies.
